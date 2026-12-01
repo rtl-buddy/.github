@@ -124,13 +124,20 @@ Each tile links to that step of the tour, with the real command and its real out
   </tr>
 </table>
 
-<div align="center">
-<a href="https://rtl-buddy.github.io/rtl_buddy/latest/tour/#place-and-route"><img src="https://raw.githubusercontent.com/rtl-buddy/rtl_buddy/main/static/img/tour/subsys-nangate45-routed.png" alt="KLayout render of the routed ALU subsystem on Nangate45" width="270" /></a>
-&nbsp;
-<a href="https://rtl-buddy.github.io/rtl_buddy/latest/tour/#annotate-your-editor"><img src="https://raw.githubusercontent.com/rtl-buddy/rtl_buddy/main/static/img/tour/nvim-wave-annotation.png" alt="Neovim showing the selected waveform signal's value rendered inline next to its declaration" width="600" /></a>
-
-*Left: the template subsystem routed on Nangate45 by `rb pnr-export`. Right: the waveform cursor's value for `y` rendered inline in Neovim.*
-</div>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://rtl-buddy.github.io/rtl_buddy/latest/tour/#place-and-route"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rtl-buddy/.github/main/profile/assets/routed-dark.png" /><img src="https://raw.githubusercontent.com/rtl-buddy/.github/main/profile/assets/routed-light.png" alt="Greyscale render of the routed ALU subsystem on Nangate45, higher metal layers darker" width="300" /></picture></a><br/>
+      <b>Routed layout</b><br/><sub><code>rb pnr</code> · <code>rb pnr-export</code></sub><br/>
+      <sub>the template subsystem on Nangate45, drawn from its GDS</sub>
+    </td>
+    <td align="center">
+      <a href="https://rtl-buddy.github.io/rtl_buddy/latest/tour/#annotate-your-editor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rtl-buddy/.github/main/profile/assets/nvim-wave-dark.png" /><img src="https://raw.githubusercontent.com/rtl-buddy/.github/main/profile/assets/nvim-wave-light.png" alt="Neovim showing the selected waveform signal's value rendered inline next to its declaration" width="571" /></picture></a><br/>
+      <b>Values in your editor</b><br/><sub><code>rb wave</code></sub><br/>
+      <sub>the waveform cursor's value for <code>y</code>, inline in Neovim</sub>
+    </td>
+  </tr>
+</table>
 
 ## The ecosystem
 
